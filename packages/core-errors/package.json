@@ -3,6 +3,11 @@
   "version": "0.0.6",
   "license": "BSD-3-Clause",
   "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/atls/common.git",
+    "directory": "packages/core-errors"
+  },
   "exports": {
     "./package.json": "./package.json",
     ".": "./src/index.ts"
