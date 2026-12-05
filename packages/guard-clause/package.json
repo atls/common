@@ -1,6 +1,11 @@
 {
   "name": "@atls/guard-clause",
   "version": "0.0.4",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/atls/common.git",
+    "directory": "packages/guard-clause"
+  },
   "license": "BSD-3-Clause",
   "type": "module",
   "exports": {

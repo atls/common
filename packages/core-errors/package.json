@@ -1,6 +1,11 @@
 {
   "name": "@atls/core-errors",
   "version": "0.0.6",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/atls/common.git",
+    "directory": "packages/core-errors"
+  },
   "license": "BSD-3-Clause",
   "type": "module",
   "exports": {
