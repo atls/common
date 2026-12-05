@@ -1,13 +1,13 @@
 {
   "name": "@atls/guard-clause",
   "version": "0.0.4",
-  "license": "BSD-3-Clause",
-  "type": "module",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/atls/common.git",
     "directory": "packages/guard-clause"
   },
+  "license": "BSD-3-Clause",
+  "type": "module",
   "exports": {
     "./package.json": "./package.json",
     ".": "./src/index.ts"
